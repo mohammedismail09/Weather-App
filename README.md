@@ -1,13 +1,13 @@
-Django Weather App
+**Django Weather App**
 
 A simple beginner-friendly weather application built using Django and the OpenWeatherMap API.
 This project focuses on understanding API integration, Django views, forms, and template rendering.
 
 
-Features:
+**Features:**
 - Search weather by city name
 - Fetch real-time data using OpenWeatherMap API
-- Display:
+- Displays:
     - Temperature (°C)
     - Weather condition
     - Weather icon
@@ -15,7 +15,7 @@ Features:
 - Clean Django project structure
 
 
-Tech Stack:
+**Tech Stack:**
 - Python
 - Django
 - HTML
@@ -24,11 +24,9 @@ Tech Stack:
 - Requests library
 
 
-API Setup:
+**API Setup:**
 - Create a free account on OpenWeatherMap
-- Generate your API key
-- Add the key in weather/views.py
-
+- Generate your API key and use it
 
 Open browser and visit:
 http://127.0.0.1:8000/
