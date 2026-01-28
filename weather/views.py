@@ -1,10 +1,10 @@
 from django.shortcuts import render
 import requests
+from django.conf import settings
 
 # Create your views here.
 
-API_KEY ='16a5235ceceb848bf8c6c9d98eb46e48'
-
+API_KEY = settings.WEATHER_API_KEY
 
 def home(request):
 	weather_data = None
