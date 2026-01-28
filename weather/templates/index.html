@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather App</title>
+    </head>
+
+    <style>
+        body {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+      
+
+.weather-info {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+    width: 250px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+/* On mouse-over, add a deeper shadow */
+.weather-info:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+
+}
+
+.container {
+  padding: 4px 8px;
+}
+
+</style>
+
+    <body>
+        <h1>Weather App</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="city" placeholder="Enter your city" required>
+            <button type="submit">Get Weather</button>
+        </form>
+
+
+        {% if weather %}
+            {% if weather.error %}
+                    <p>{{ weather.error }}</p>
+            {% else %}
+            <div class="weather-info">
+                <div class="container">
+
+
+                
+                
+                <h2>Weather in {{ weather.city }}</h2>
+                {% comment %} <h3>{{ weather.city }}</h3> {% endcomment %}
+                <p>🌡️ Temperature: {{ weather.temperature }} °C</p>
+                <p>☁️ Condition: {{ weather.description }}</p>
+                <img src="https://openweathermap.org/img/wn/{{ weather.icon }}@2x.png">
+            {% endif %}
+        {% endif %}
+                </div>
+                </div>
+
+    </body>
+</html>
